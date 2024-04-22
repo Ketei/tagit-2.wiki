@@ -1,4 +1,4 @@
-# Step-by-Step:
+# Step-by-Step
 
 0. (Optional) Press the wizard button or Tagger -> Tag Wizard to start up the wizard. On the wizard select the options that apply to your work, add characters then press finish on the bottom left to get a basic tag list.
 
