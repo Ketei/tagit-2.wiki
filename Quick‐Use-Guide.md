@@ -15,6 +15,6 @@
 
 Once you've generated your list you can either:
 
-1. Copy the list to use it immediatly by pressing the **"Copy List"** button.
-1. Export the list as a txt file by pressing the **"Export List"** button.
-1. Save the file and load it later pressing the **disk** button at the top left or on the dropdown menu `Tagger -> Save List`
+* Copy the list to use it immediatly by pressing the **"Copy List"** button.
+* Export the list as a txt file by pressing the **"Export List"** button.
+* Save the file and load it later pressing the **disk** button at the top left or on the dropdown menu `Tagger -> Save List`
