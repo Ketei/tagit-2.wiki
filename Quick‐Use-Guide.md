@@ -1,4 +1,4 @@
-# Quick Use Guide:
+# Step-by-Step:
 
 0. (Optional) Press the wizard button or Tagger -> Tag Wizard to start up the wizard. On the wizard select the options that apply to your work, add characters then press finish on the bottom left to get a basic tag list.
 
@@ -13,7 +13,7 @@
 1. On the top right select the formatting you want your list to have.
 1. Press the **"Generate List"** button and your list will generate.
 
-## Once you've generated your list you can either:
+Once you've generated your list you can either:
 
 1. Copy the list to use it immediatly by pressing the **"Copy List"** button.
 1. Export the list as a txt file by pressing the **"Export List"** button.
