@@ -11,6 +11,11 @@ You can add repeated symbols as prefixes such as @@ and it won't conflic with th
 You can also do more advanced formatting that includes multiple words. For example, adding ! as a prefix with the format `{0} with {1}` will allow us to call it from the tagger like this `!cookies,tea` and it'll add the tag `cookies with tea`.
 You can also repeat them: `{0} with {1}. Oh, did I say {0}?` Calling it with `cookies,tea` will result in `cookies with tea. Oh, did I say cookies?`
 
+You can now also call prefixes and add multiple tags by separating each tag with `|`.
+> Adding the prefix `#` with the value `@{0}|plumber` when used like `#mario` would add 2 tags: 
+> * `@mario` -> `mario (character)`
+> * `plumber`
+
 You can test the prefixes on the right if you want to see how it works. Just write it and press `enter` or press the `Test` button.
 
 
